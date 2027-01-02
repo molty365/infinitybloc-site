@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2027-01-01T19:44:51.064595+00:00",
+  "generatedAt": "2027-01-02T05:51:33.756727+00:00",
   "totalProducers": 39,
   "producers": [
     {
@@ -10,13 +10,13 @@
       "is_active": 1,
       "sslVerified": true,
       "apiVerified": true,
-      "apiResponseMs": 261,
+      "apiResponseMs": 242,
       "sslVerifiedTestNet": true,
       "apiVerifiedTestNet": true,
-      "apiResponseMsTestNet": 300,
+      "apiResponseMsTestNet": 297,
       "missedBlocksPerRotation": 0,
       "lifetimeMissedBlocks": 16091,
-      "lifetimeProducedBlocks": 22850098,
+      "lifetimeProducedBlocks": 22853566,
       "timesKicked": 0,
       "p2pEndpoint": "telos.caleos.io:9877",
       "org": {
@@ -46,7 +46,7 @@
         }
       },
       "validationErrors": [],
-      "checkedAt": "2027-01-01T19:43:45.841371+00:00"
+      "checkedAt": "2027-01-02T05:50:31.312600+00:00"
     },
     {
       "owner": "telosmadrid1",
@@ -62,7 +62,7 @@
       "apiResponseMsTestNet": -1,
       "missedBlocksPerRotation": 0,
       "lifetimeMissedBlocks": 14967,
-      "lifetimeProducedBlocks": 22990215,
+      "lifetimeProducedBlocks": 22993683,
       "timesKicked": 0,
       "p2pEndpoint": "seed.eosiomadrid.io:9870",
       "org": {
@@ -96,7 +96,7 @@
         "SSL failed: https://hyperion.eosiomadrid.io",
         "API failed: https://hyperion.eosiomadrid.io/v1/chain/get_info"
       ],
-      "checkedAt": "2027-01-01T19:43:45.841621+00:00"
+      "checkedAt": "2027-01-02T05:50:31.312900+00:00"
     },
     {
       "owner": "infinitybloc",
@@ -106,13 +106,13 @@
       "is_active": 1,
       "sslVerified": true,
       "apiVerified": true,
-      "apiResponseMs": 488,
+      "apiResponseMs": 569,
       "sslVerifiedTestNet": true,
       "apiVerifiedTestNet": true,
-      "apiResponseMsTestNet": 520,
+      "apiResponseMsTestNet": 448,
       "missedBlocksPerRotation": 0,
       "lifetimeMissedBlocks": 26000,
-      "lifetimeProducedBlocks": 22651953,
+      "lifetimeProducedBlocks": 22655421,
       "timesKicked": 0,
       "p2pEndpoint": "peer-telos-mainnet.infinitybloc.io:9876",
       "org": {
@@ -139,7 +139,7 @@
         }
       },
       "validationErrors": [],
-      "checkedAt": "2027-01-01T19:43:45.842009+00:00"
+      "checkedAt": "2027-01-02T05:50:31.313299+00:00"
     },
     {
       "owner": "telosgreenbp",
@@ -149,13 +149,13 @@
       "is_active": 1,
       "sslVerified": false,
       "apiVerified": true,
-      "apiResponseMs": 821,
+      "apiResponseMs": 671,
       "sslVerifiedTestNet": false,
       "apiVerifiedTestNet": true,
-      "apiResponseMsTestNet": 529,
+      "apiResponseMsTestNet": 610,
       "missedBlocksPerRotation": 0,
       "lifetimeMissedBlocks": 25950,
-      "lifetimeProducedBlocks": 22880539,
+      "lifetimeProducedBlocks": 22884007,
       "timesKicked": 0,
       "p2pEndpoint": "p2p2.telos.telosgreen.com:9877",
       "org": {
@@ -193,23 +193,23 @@
         "SSL failed: https://api.telos.telosgreen.com",
         "Testnet SSL failed: https://api.testnet.telosgreen.com"
       ],
-      "checkedAt": "2027-01-01T19:43:45.842315+00:00"
+      "checkedAt": "2027-01-02T05:50:31.313645+00:00"
     },
     {
       "owner": "eosphereiobp",
-      "scheduleType": "standby",
+      "scheduleType": "active",
       "total_votes": "749030638529.42834472656250000",
       "url": "https://www.eosphere.io",
       "is_active": 1,
       "sslVerified": true,
       "apiVerified": true,
-      "apiResponseMs": 695,
+      "apiResponseMs": 774,
       "sslVerifiedTestNet": true,
       "apiVerifiedTestNet": true,
-      "apiResponseMsTestNet": 683,
+      "apiResponseMsTestNet": 705,
       "missedBlocksPerRotation": 0,
       "lifetimeMissedBlocks": 5781,
-      "lifetimeProducedBlocks": 20409072,
+      "lifetimeProducedBlocks": 20410404,
       "timesKicked": 0,
       "p2pEndpoint": "peer1-telos.eosphere.io:9876",
       "org": {
@@ -244,23 +244,23 @@
         }
       },
       "validationErrors": [],
-      "checkedAt": "2027-01-01T19:43:45.842528+00:00"
+      "checkedAt": "2027-01-02T05:50:31.314094+00:00"
     },
     {
       "owner": "votetelosusa",
-      "scheduleType": "active",
+      "scheduleType": "standby",
       "total_votes": "725920173237.31982421875000000",
       "url": "https://eosusa.io/bp/telos",
       "is_active": 1,
       "sslVerified": true,
       "apiVerified": true,
-      "apiResponseMs": 323,
+      "apiResponseMs": 278,
       "sslVerifiedTestNet": false,
       "apiVerifiedTestNet": false,
       "apiResponseMsTestNet": -1,
       "missedBlocksPerRotation": 0,
       "lifetimeMissedBlocks": 20526,
-      "lifetimeProducedBlocks": 20360809,
+      "lifetimeProducedBlocks": 20362933,
       "timesKicked": 0,
       "p2pEndpoint": "telos.p2p.eosusa.io:9876",
       "org": {
@@ -294,7 +294,7 @@
       "validationErrors": [
         "bp.json at https://eosusa.io/bp/telosbp.json unreachable \u2014 trying /bp.json"
       ],
-      "checkedAt": "2027-01-01T19:43:45.842829+00:00"
+      "checkedAt": "2027-01-02T05:50:31.314581+00:00"
     },
     {
       "owner": "telosunlimit",
@@ -304,13 +304,13 @@
       "is_active": 1,
       "sslVerified": true,
       "apiVerified": true,
-      "apiResponseMs": 648,
+      "apiResponseMs": 220,
       "sslVerifiedTestNet": true,
       "apiVerifiedTestNet": true,
-      "apiResponseMsTestNet": 340,
-      "missedBlocksPerRotation": 1,
-      "lifetimeMissedBlocks": 1290,
-      "lifetimeProducedBlocks": 16951202,
+      "apiResponseMsTestNet": 477,
+      "missedBlocksPerRotation": 0,
+      "lifetimeMissedBlocks": 1291,
+      "lifetimeProducedBlocks": 16954670,
       "timesKicked": 0,
       "p2pEndpoint": "p2p.telosunlimited.com:9876",
       "org": {
@@ -344,7 +344,7 @@
         }
       },
       "validationErrors": [],
-      "checkedAt": "2027-01-01T19:43:45.843072+00:00"
+      "checkedAt": "2027-01-02T05:50:31.314958+00:00"
     },
     {
       "owner": "telosarabia1",
@@ -355,20 +355,46 @@
       "sslVerified": false,
       "apiVerified": false,
       "apiResponseMs": -1,
-      "sslVerifiedTestNet": false,
+      "sslVerifiedTestNet": true,
       "apiVerifiedTestNet": false,
       "apiResponseMsTestNet": -1,
       "missedBlocksPerRotation": 0,
       "lifetimeMissedBlocks": 9615,
-      "lifetimeProducedBlocks": 18750252,
+      "lifetimeProducedBlocks": 18753720,
       "timesKicked": 0,
-      "p2pEndpoint": null,
-      "org": {},
+      "p2pEndpoint": "p2p.telosarabia.net:9876",
+      "org": {
+        "candidate_name": "EOSArabia",
+        "website": "https://eosarabia.net",
+        "code_of_conduct": "https://eosarabia.net/code-conduct",
+        "ownership_disclosure": "https://eosarabia.net/ownership",
+        "email": "info@telosarabia.net",
+        "phone": "+966507338865",
+        "github_user": "EOS-Arabia",
+        "branding": {
+          "logo_256": "https://eosarabia.net/Gold_Logo-256.png",
+          "logo_1024": "https://eosarabia.net/Gold_Logo-1024.png",
+          "logo_svg": "https://eosarabia.net/Gold_Logo.svg"
+        },
+        "location": {
+          "name": "UAE,Dubai",
+          "country": "AE",
+          "latitude": 25.0929383,
+          "longitude": 55.1901911
+        },
+        "social": {
+          "steemit": "telosarabia",
+          "twitter": "Telosarabia",
+          "youtube": "channel/UCku8FY8kPuJ7asKw5LKTDIg",
+          "telegram": "Telos_Arabia"
+        }
+      },
       "validationErrors": [
-        "bp.json at https://eosarabia.net/telos.json unreachable \u2014 trying /bp.json",
-        "/bp.json also unreachable"
+        "SSL failed: https://api.telosarabia.net",
+        "API failed: https://api.telosarabia.net/v1/chain/get_info",
+        "Testnet API failed: https://testnet2api.telosarabia.net"
       ],
-      "checkedAt": "2027-01-01T19:43:45.843307+00:00"
+      "checkedAt": "2027-01-02T05:50:31.315308+00:00"
     },
     {
       "owner": "persiantelos",
@@ -384,7 +410,7 @@
       "apiResponseMsTestNet": -1,
       "missedBlocksPerRotation": 0,
       "lifetimeMissedBlocks": 13407,
-      "lifetimeProducedBlocks": 16673698,
+      "lifetimeProducedBlocks": 16677166,
       "timesKicked": 0,
       "p2pEndpoint": "mainnet.persiantelos.com:8880",
       "org": {
@@ -413,7 +439,7 @@
       "validationErrors": [
         "No ssl_endpoint found in bp.json nodes"
       ],
-      "checkedAt": "2027-01-01T19:43:45.843529+00:00"
+      "checkedAt": "2027-01-02T05:50:31.315655+00:00"
     },
     {
       "owner": "teloscentral",
@@ -429,7 +455,7 @@
       "apiResponseMsTestNet": -1,
       "missedBlocksPerRotation": 0,
       "lifetimeMissedBlocks": 44879,
-      "lifetimeProducedBlocks": 12361497,
+      "lifetimeProducedBlocks": 12364965,
       "timesKicked": 0,
       "p2pEndpoint": "sslapi.teloscentral.com:9876",
       "org": {
@@ -462,7 +488,7 @@
         "Testnet SSL failed: https://sslapi.teloscentral.com:8891",
         "Testnet API failed: https://sslapi.teloscentral.com:8891"
       ],
-      "checkedAt": "2027-01-01T19:43:45.843616+00:00"
+      "checkedAt": "2027-01-02T05:50:31.315811+00:00"
     },
     {
       "owner": "telosgermany",
@@ -472,13 +498,13 @@
       "is_active": 1,
       "sslVerified": true,
       "apiVerified": true,
-      "apiResponseMs": 697,
+      "apiResponseMs": 566,
       "sslVerifiedTestNet": true,
       "apiVerifiedTestNet": true,
-      "apiResponseMsTestNet": 467,
+      "apiResponseMsTestNet": 559,
       "missedBlocksPerRotation": 0,
       "lifetimeMissedBlocks": 5660,
-      "lifetimeProducedBlocks": 10550574,
+      "lifetimeProducedBlocks": 10554042,
       "timesKicked": 0,
       "p2pEndpoint": "p2p.telosgermany.genereos.io:9876",
       "org": {
@@ -512,7 +538,7 @@
         }
       },
       "validationErrors": [],
-      "checkedAt": "2027-01-01T19:43:45.843686+00:00"
+      "checkedAt": "2027-01-02T05:50:31.315991+00:00"
     },
     {
       "owner": "amsterdam",
@@ -522,13 +548,13 @@
       "is_active": 1,
       "sslVerified": true,
       "apiVerified": true,
-      "apiResponseMs": 981,
+      "apiResponseMs": 1057,
       "sslVerifiedTestNet": false,
       "apiVerifiedTestNet": false,
       "apiResponseMsTestNet": -1,
       "missedBlocksPerRotation": 0,
       "lifetimeMissedBlocks": 2269,
-      "lifetimeProducedBlocks": 9385596,
+      "lifetimeProducedBlocks": 9389064,
       "timesKicked": 0,
       "p2pEndpoint": "telos.eu.eosamsterdam.net:9120",
       "org": {
@@ -559,7 +585,7 @@
         }
       },
       "validationErrors": [],
-      "checkedAt": "2027-01-01T19:43:45.843796+00:00"
+      "checkedAt": "2027-01-02T05:50:31.316246+00:00"
     },
     {
       "owner": "telosindiabp",
@@ -569,13 +595,13 @@
       "is_active": 1,
       "sslVerified": true,
       "apiVerified": true,
-      "apiResponseMs": 717,
+      "apiResponseMs": 713,
       "sslVerifiedTestNet": true,
       "apiVerifiedTestNet": true,
-      "apiResponseMsTestNet": 579,
+      "apiResponseMsTestNet": 651,
       "missedBlocksPerRotation": 0,
       "lifetimeMissedBlocks": 651,
-      "lifetimeProducedBlocks": 4216412,
+      "lifetimeProducedBlocks": 4219875,
       "timesKicked": 0,
       "p2pEndpoint": "p2p.telos.blocksindia.com:7776",
       "org": {
@@ -605,7 +631,7 @@
         }
       },
       "validationErrors": [],
-      "checkedAt": "2027-01-01T19:43:45.843853+00:00"
+      "checkedAt": "2027-01-02T05:50:31.316364+00:00"
     },
     {
       "owner": "bigironbptex",
@@ -615,13 +641,13 @@
       "is_active": 1,
       "sslVerified": true,
       "apiVerified": true,
-      "apiResponseMs": 492,
+      "apiResponseMs": 728,
       "sslVerifiedTestNet": true,
       "apiVerifiedTestNet": true,
-      "apiResponseMsTestNet": 555,
+      "apiResponseMsTestNet": 654,
       "missedBlocksPerRotation": 0,
       "lifetimeMissedBlocks": 7756,
-      "lifetimeProducedBlocks": 7017123,
+      "lifetimeProducedBlocks": 7020591,
       "timesKicked": 0,
       "p2pEndpoint": "p2p.bigironbp.io:9876",
       "org": {
@@ -649,7 +675,7 @@
         }
       },
       "validationErrors": [],
-      "checkedAt": "2027-01-01T19:43:45.843903+00:00"
+      "checkedAt": "2027-01-02T05:50:31.316462+00:00"
     },
     {
       "owner": "eosriobrazil",
@@ -659,13 +685,13 @@
       "is_active": 1,
       "sslVerified": true,
       "apiVerified": true,
-      "apiResponseMs": 715,
+      "apiResponseMs": 574,
       "sslVerifiedTestNet": true,
       "apiVerifiedTestNet": true,
-      "apiResponseMsTestNet": 564,
+      "apiResponseMsTestNet": 582,
       "missedBlocksPerRotation": 0,
       "lifetimeMissedBlocks": 6069,
-      "lifetimeProducedBlocks": 16102740,
+      "lifetimeProducedBlocks": 16106208,
       "timesKicked": 0,
       "p2pEndpoint": "telos.eosrio.io:8092",
       "org": {
@@ -698,7 +724,7 @@
         "chain_resources": "https://hyperion.docs.eosrio.io"
       },
       "validationErrors": [],
-      "checkedAt": "2027-01-01T19:43:45.843947+00:00"
+      "checkedAt": "2027-01-02T05:50:31.316544+00:00"
     },
     {
       "owner": "bp.yknot",
@@ -708,13 +734,13 @@
       "is_active": 1,
       "sslVerified": true,
       "apiVerified": true,
-      "apiResponseMs": 1210,
+      "apiResponseMs": 1326,
       "sslVerifiedTestNet": true,
       "apiVerifiedTestNet": true,
-      "apiResponseMsTestNet": 980,
+      "apiResponseMsTestNet": 998,
       "missedBlocksPerRotation": 0,
       "lifetimeMissedBlocks": 16417,
-      "lifetimeProducedBlocks": 3566993,
+      "lifetimeProducedBlocks": 3570461,
       "timesKicked": 0,
       "p2pEndpoint": "p2p-telos.y-knot.io",
       "org": {
@@ -743,7 +769,7 @@
         }
       },
       "validationErrors": [],
-      "checkedAt": "2027-01-01T19:43:45.843989+00:00"
+      "checkedAt": "2027-01-02T05:50:31.316622+00:00"
     },
     {
       "owner": "cryptolions1",
@@ -753,13 +779,13 @@
       "is_active": 1,
       "sslVerified": true,
       "apiVerified": true,
-      "apiResponseMs": 593,
+      "apiResponseMs": 609,
       "sslVerifiedTestNet": true,
       "apiVerifiedTestNet": true,
-      "apiResponseMsTestNet": 564,
+      "apiResponseMsTestNet": 572,
       "missedBlocksPerRotation": 0,
       "lifetimeMissedBlocks": 11377,
-      "lifetimeProducedBlocks": 2198994,
+      "lifetimeProducedBlocks": 2202462,
       "timesKicked": 0,
       "p2pEndpoint": "telos.cryptolions.io:9871",
       "org": {
@@ -798,7 +824,7 @@
         }
       },
       "validationErrors": [],
-      "checkedAt": "2027-01-01T19:43:45.844031+00:00"
+      "checkedAt": "2027-01-02T05:50:31.316701+00:00"
     },
     {
       "owner": "eosiodetroit",
@@ -808,13 +834,13 @@
       "is_active": 1,
       "sslVerified": true,
       "apiVerified": true,
-      "apiResponseMs": 286,
+      "apiResponseMs": 510,
       "sslVerifiedTestNet": false,
       "apiVerifiedTestNet": false,
       "apiResponseMsTestNet": -1,
       "missedBlocksPerRotation": 0,
       "lifetimeMissedBlocks": 9380,
-      "lifetimeProducedBlocks": 7513163,
+      "lifetimeProducedBlocks": 7516631,
       "timesKicked": 0,
       "p2pEndpoint": "p2p.telos.detroitledger.tech:1337",
       "org": {
@@ -857,7 +883,7 @@
         "Testnet SSL failed: https://testnet.telos.detroitledger.tech",
         "Testnet API failed: https://testnet.telos.detroitledger.tech"
       ],
-      "checkedAt": "2027-01-01T19:43:45.844077+00:00"
+      "checkedAt": "2027-01-02T05:50:31.316784+00:00"
     },
     {
       "owner": "ledgerwisete",
@@ -867,13 +893,13 @@
       "is_active": 1,
       "sslVerified": true,
       "apiVerified": true,
-      "apiResponseMs": 448,
+      "apiResponseMs": 597,
       "sslVerifiedTestNet": false,
       "apiVerifiedTestNet": false,
       "apiResponseMsTestNet": -1,
       "missedBlocksPerRotation": 0,
       "lifetimeMissedBlocks": 1746,
-      "lifetimeProducedBlocks": 1845623,
+      "lifetimeProducedBlocks": 1849103,
       "timesKicked": 0,
       "p2pEndpoint": "telosp2p.ledgerwise.io:29876",
       "org": {
@@ -903,7 +929,7 @@
         }
       },
       "validationErrors": [],
-      "checkedAt": "2027-01-01T19:43:45.844156+00:00"
+      "checkedAt": "2027-01-02T05:50:31.316952+00:00"
     },
     {
       "owner": "bp.adex",
@@ -913,13 +939,13 @@
       "is_active": 1,
       "sslVerified": true,
       "apiVerified": true,
-      "apiResponseMs": 674,
+      "apiResponseMs": 780,
       "sslVerifiedTestNet": true,
       "apiVerifiedTestNet": true,
-      "apiResponseMsTestNet": 812,
+      "apiResponseMsTestNet": 662,
       "missedBlocksPerRotation": 0,
       "lifetimeMissedBlocks": 2206,
-      "lifetimeProducedBlocks": 1676848,
+      "lifetimeProducedBlocks": 1680315,
       "timesKicked": 0,
       "p2pEndpoint": "p2p-telos.a-dex.xyz:9976",
       "org": {
@@ -949,7 +975,7 @@
         }
       },
       "validationErrors": [],
-      "checkedAt": "2027-01-01T19:43:45.844206+00:00"
+      "checkedAt": "2027-01-02T05:50:31.317054+00:00"
     },
     {
       "owner": "bp.any",
@@ -965,7 +991,7 @@
       "apiResponseMsTestNet": -1,
       "missedBlocksPerRotation": 0,
       "lifetimeMissedBlocks": 2700,
-      "lifetimeProducedBlocks": 836423,
+      "lifetimeProducedBlocks": 839891,
       "timesKicked": 0,
       "p2pEndpoint": null,
       "org": {},
@@ -973,7 +999,7 @@
         "chains.json missing \u2014 trying /bp.json",
         "/bp.json also unreachable"
       ],
-      "checkedAt": "2027-01-01T19:43:45.844278+00:00"
+      "checkedAt": "2027-01-02T05:50:31.317140+00:00"
     },
     {
       "owner": "smartelos",
@@ -997,11 +1023,11 @@
         "chains.json missing \u2014 trying /bp.json",
         "/bp.json also unreachable"
       ],
-      "checkedAt": "2027-01-01T19:43:45.844326+00:00"
+      "checkedAt": "2027-01-02T05:50:31.317219+00:00"
     },
     {
       "owner": "telosamigoss",
-      "scheduleType": "active",
+      "scheduleType": "standby",
       "total_votes": "78092231130.59956359863281250",
       "url": "https://www.tlos.news",
       "is_active": 1,
@@ -1013,7 +1039,7 @@
       "apiResponseMsTestNet": -1,
       "missedBlocksPerRotation": 0,
       "lifetimeMissedBlocks": 4157,
-      "lifetimeProducedBlocks": 281455,
+      "lifetimeProducedBlocks": 283579,
       "timesKicked": 0,
       "p2pEndpoint": null,
       "org": {},
@@ -1021,23 +1047,23 @@
         "chains.json missing \u2014 trying /bp.json",
         "/bp.json also unreachable"
       ],
-      "checkedAt": "2027-01-01T19:43:45.844369+00:00"
+      "checkedAt": "2027-01-02T05:50:31.317300+00:00"
     },
     {
       "owner": "bp.alcor",
-      "scheduleType": "standby",
+      "scheduleType": "active",
       "total_votes": "76666773526.03752136230468750",
       "url": "https://bp.alcor.exchange",
       "is_active": 1,
       "sslVerified": true,
       "apiVerified": true,
-      "apiResponseMs": 413,
+      "apiResponseMs": 664,
       "sslVerifiedTestNet": true,
       "apiVerifiedTestNet": true,
-      "apiResponseMsTestNet": 429,
+      "apiResponseMsTestNet": 689,
       "missedBlocksPerRotation": 0,
       "lifetimeMissedBlocks": 0,
-      "lifetimeProducedBlocks": 57660,
+      "lifetimeProducedBlocks": 58992,
       "timesKicked": 0,
       "p2pEndpoint": "telos-p2p.alcor.exchange:9881",
       "org": {
@@ -1068,7 +1094,7 @@
         }
       },
       "validationErrors": [],
-      "checkedAt": "2027-01-01T19:43:45.844417+00:00"
+      "checkedAt": "2027-01-02T05:50:31.317386+00:00"
     },
     {
       "owner": "datacloudly2",
@@ -1103,7 +1129,7 @@
         "chains.json missing \u2014 trying /bp.json",
         "No ssl_endpoint found in bp.json nodes"
       ],
-      "checkedAt": "2027-01-01T19:43:45.844460+00:00"
+      "checkedAt": "2027-01-02T05:50:31.317507+00:00"
     },
     {
       "owner": "telosusa555a",
@@ -1113,7 +1139,7 @@
       "is_active": 1,
       "sslVerified": true,
       "apiVerified": true,
-      "apiResponseMs": 261,
+      "apiResponseMs": 558,
       "sslVerifiedTestNet": false,
       "apiVerifiedTestNet": false,
       "apiResponseMsTestNet": -1,
@@ -1153,7 +1179,7 @@
       "validationErrors": [
         "bp.json at https://eosusa.io/bp/telosbp.json unreachable \u2014 trying /bp.json"
       ],
-      "checkedAt": "2027-01-01T19:43:45.844538+00:00"
+      "checkedAt": "2027-01-02T05:50:31.317653+00:00"
     },
     {
       "owner": "telosusa555b",
@@ -1163,7 +1189,7 @@
       "is_active": 1,
       "sslVerified": true,
       "apiVerified": true,
-      "apiResponseMs": 757,
+      "apiResponseMs": 633,
       "sslVerifiedTestNet": false,
       "apiVerifiedTestNet": false,
       "apiResponseMsTestNet": -1,
@@ -1203,7 +1229,7 @@
       "validationErrors": [
         "bp.json at https://eosusa.io/bp/telosbp.json unreachable \u2014 trying /bp.json"
       ],
-      "checkedAt": "2027-01-01T19:43:45.844567+00:00"
+      "checkedAt": "2027-01-02T05:50:31.317704+00:00"
     },
     {
       "owner": "telosusa555e",
@@ -1213,7 +1239,7 @@
       "is_active": 1,
       "sslVerified": true,
       "apiVerified": true,
-      "apiResponseMs": 439,
+      "apiResponseMs": 370,
       "sslVerifiedTestNet": false,
       "apiVerifiedTestNet": false,
       "apiResponseMsTestNet": -1,
@@ -1253,7 +1279,7 @@
       "validationErrors": [
         "bp.json at https://eosusa.io/bp/telosbp.json unreachable \u2014 trying /bp.json"
       ],
-      "checkedAt": "2027-01-01T19:43:45.844590+00:00"
+      "checkedAt": "2027-01-02T05:50:31.317744+00:00"
     },
     {
       "owner": "telosusa555d",
@@ -1263,7 +1289,7 @@
       "is_active": 1,
       "sslVerified": true,
       "apiVerified": true,
-      "apiResponseMs": 268,
+      "apiResponseMs": 636,
       "sslVerifiedTestNet": false,
       "apiVerifiedTestNet": false,
       "apiResponseMsTestNet": -1,
@@ -1303,7 +1329,7 @@
       "validationErrors": [
         "bp.json at https://eosusa.io/bp/telosbp.json unreachable \u2014 trying /bp.json"
       ],
-      "checkedAt": "2027-01-01T19:43:45.844611+00:00"
+      "checkedAt": "2027-01-02T05:50:31.317788+00:00"
     },
     {
       "owner": "telosusa5555",
@@ -1313,7 +1339,7 @@
       "is_active": 1,
       "sslVerified": true,
       "apiVerified": true,
-      "apiResponseMs": 671,
+      "apiResponseMs": 340,
       "sslVerifiedTestNet": false,
       "apiVerifiedTestNet": false,
       "apiResponseMsTestNet": -1,
@@ -1353,7 +1379,7 @@
       "validationErrors": [
         "bp.json at https://eosusa.io/bp/telosbp.json unreachable \u2014 trying /bp.json"
       ],
-      "checkedAt": "2027-01-01T19:43:45.844629+00:00"
+      "checkedAt": "2027-01-02T05:50:31.317826+00:00"
     },
     {
       "owner": "telosusa555c",
@@ -1363,7 +1389,7 @@
       "is_active": 1,
       "sslVerified": true,
       "apiVerified": true,
-      "apiResponseMs": 520,
+      "apiResponseMs": 675,
       "sslVerifiedTestNet": false,
       "apiVerifiedTestNet": false,
       "apiResponseMsTestNet": -1,
@@ -1403,7 +1429,7 @@
       "validationErrors": [
         "bp.json at https://eosusa.io/bp/telosbp.json unreachable \u2014 trying /bp.json"
       ],
-      "checkedAt": "2027-01-01T19:43:45.844650+00:00"
+      "checkedAt": "2027-01-02T05:50:31.317900+00:00"
     },
     {
       "owner": "telosusa3333",
@@ -1413,7 +1439,7 @@
       "is_active": 1,
       "sslVerified": true,
       "apiVerified": true,
-      "apiResponseMs": 727,
+      "apiResponseMs": 70,
       "sslVerifiedTestNet": false,
       "apiVerifiedTestNet": false,
       "apiResponseMsTestNet": -1,
@@ -1453,7 +1479,7 @@
       "validationErrors": [
         "bp.json at https://eosusa.io/bp/telosbp.json unreachable \u2014 trying /bp.json"
       ],
-      "checkedAt": "2027-01-01T19:43:45.844671+00:00"
+      "checkedAt": "2027-01-02T05:50:31.317967+00:00"
     },
     {
       "owner": "telosusa1111",
@@ -1463,7 +1489,7 @@
       "is_active": 1,
       "sslVerified": true,
       "apiVerified": true,
-      "apiResponseMs": 688,
+      "apiResponseMs": 69,
       "sslVerifiedTestNet": false,
       "apiVerifiedTestNet": false,
       "apiResponseMsTestNet": -1,
@@ -1503,7 +1529,7 @@
       "validationErrors": [
         "bp.json at https://eosusa.io/bp/telosbp.json unreachable \u2014 trying /bp.json"
       ],
-      "checkedAt": "2027-01-01T19:43:45.844689+00:00"
+      "checkedAt": "2027-01-02T05:50:31.318006+00:00"
     },
     {
       "owner": "telosusa4444",
@@ -1513,7 +1539,7 @@
       "is_active": 1,
       "sslVerified": true,
       "apiVerified": true,
-      "apiResponseMs": 627,
+      "apiResponseMs": 71,
       "sslVerifiedTestNet": false,
       "apiVerifiedTestNet": false,
       "apiResponseMsTestNet": -1,
@@ -1553,7 +1579,7 @@
       "validationErrors": [
         "bp.json at https://eosusa.io/bp/telosbp.json unreachable \u2014 trying /bp.json"
       ],
-      "checkedAt": "2027-01-01T19:43:45.844709+00:00"
+      "checkedAt": "2027-01-02T05:50:31.318059+00:00"
     },
     {
       "owner": "telosusa555f",
@@ -1563,7 +1589,7 @@
       "is_active": 1,
       "sslVerified": true,
       "apiVerified": true,
-      "apiResponseMs": 344,
+      "apiResponseMs": 68,
       "sslVerifiedTestNet": false,
       "apiVerifiedTestNet": false,
       "apiResponseMsTestNet": -1,
@@ -1603,7 +1629,7 @@
       "validationErrors": [
         "bp.json at https://eosusa.io/bp/telosbp.json unreachable \u2014 trying /bp.json"
       ],
-      "checkedAt": "2027-01-01T19:43:45.844726+00:00"
+      "checkedAt": "2027-01-02T05:50:31.318097+00:00"
     },
     {
       "owner": "telosusa2222",
@@ -1613,7 +1639,7 @@
       "is_active": 1,
       "sslVerified": true,
       "apiVerified": true,
-      "apiResponseMs": 292,
+      "apiResponseMs": 69,
       "sslVerifiedTestNet": false,
       "apiVerifiedTestNet": false,
       "apiResponseMsTestNet": -1,
@@ -1653,7 +1679,7 @@
       "validationErrors": [
         "bp.json at https://eosusa.io/bp/telosbp.json unreachable \u2014 trying /bp.json"
       ],
-      "checkedAt": "2027-01-01T19:43:45.844743+00:00"
+      "checkedAt": "2027-01-02T05:50:31.318132+00:00"
     },
     {
       "owner": "yunblocktrex",
@@ -1677,7 +1703,7 @@
         "chains.json missing \u2014 trying /bp.json",
         "/bp.json also unreachable"
       ],
-      "checkedAt": "2027-01-01T19:43:45.844759+00:00"
+      "checkedAt": "2027-01-02T05:50:31.318166+00:00"
     },
     {
       "owner": "sockaajjjjaa",
@@ -1701,7 +1727,7 @@
         "chains.json missing \u2014 trying /bp.json",
         "/bp.json also unreachable"
       ],
-      "checkedAt": "2027-01-01T19:43:45.844788+00:00"
+      "checkedAt": "2027-01-02T05:50:31.318223+00:00"
     },
     {
       "owner": "sockbajjjjaa",
@@ -1725,7 +1751,7 @@
         "chains.json missing \u2014 trying /bp.json",
         "/bp.json also unreachable"
       ],
-      "checkedAt": "2027-01-01T19:43:45.844844+00:00"
+      "checkedAt": "2027-01-02T05:50:31.318308+00:00"
     }
   ]
 }
